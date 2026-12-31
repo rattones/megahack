@@ -35,5 +35,11 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "resolutions": {
+    "shell-quote": "^1.8.4",
+    "form-data": "^2.5.4",
+    "loader-utils": "^1.4.1",
+    "json-schema": "^0.4.0"
   }
 }
